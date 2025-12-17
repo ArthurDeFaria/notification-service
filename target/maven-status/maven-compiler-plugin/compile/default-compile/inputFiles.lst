@@ -1,0 +1,11 @@
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/consumers/NotificationConsumer.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/services/EmailServiceImpl.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/services/TemplateService.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/dtos/NotificationPayload.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/NotificationServiceApplication.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/config/RabbitMQConfig.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/services/EmailService.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/models/Notification.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/models/NotificationStatus.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/repositories/NotificationRepository.java
+/home/arthur/archives/projects/git/notification-service/src/main/java/com/example/notificationservice/services/TemplateServiceImpl.java

@@ -1,0 +1,11 @@
+com/example/notificationservice/repositories/NotificationRepository.class
+com/example/notificationservice/dtos/NotificationPayload.class
+com/example/notificationservice/services/TemplateService.class
+com/example/notificationservice/consumers/NotificationConsumer.class
+com/example/notificationservice/services/EmailServiceImpl.class
+com/example/notificationservice/services/EmailService.class
+com/example/notificationservice/services/TemplateServiceImpl.class
+com/example/notificationservice/models/Notification.class
+com/example/notificationservice/NotificationServiceApplication.class
+com/example/notificationservice/config/RabbitMQConfig.class
+com/example/notificationservice/models/NotificationStatus.class

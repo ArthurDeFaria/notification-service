@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Notification</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h1>Olá, <span th:text="${name}">Cliente</span>!</h1>
+    <p>Este é um e-mail de boas-vindas.</p>
+    <p>Para começar, acesse sua conta através do link abaixo:</p>
+    <p><a th:href="${link}">Acessar minha conta</a></p>
+    <br/>
+    <p>Atenciosamente,</p>
+    <p>Equipe Notification Service</p>
+</body>
+</html>
