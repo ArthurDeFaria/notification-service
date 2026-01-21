@@ -21,12 +21,13 @@ graph LR
     E -->|2. Route| Q[Notification Queue]
     Q -->|3. Consume| C[Java Consumer]
     C -->|4. Send Email| SMTP[SMTP Server / Mailtrap]
-    
+
     subgraph "Resiliency Strategy"
-    C -- "❌ Error (SMTP Down)" --> R[Retry Wait (1s, 2s, 4s)]
+    %% A correção principal está na linha abaixo, adicionando aspas dentro dos colchetes
+    C -- "❌ Error (SMTP Down)" --> R["Retry Wait (1s, 2s, 4s)"]
     R -- "Retry Exhausted" --> DLQ[Dead Letter Queue]
     end
-    
+
     C -- "✅ Success" --> DB[(MongoDB Audit)]
 ```
 
