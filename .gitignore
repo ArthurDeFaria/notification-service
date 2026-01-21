@@ -1,0 +1,9 @@
+# Ignorar arquivos de sistema e build
+target/
+*.class
+
+# Ignorar configurações do VS Code (onde está o launch.json com as senhas)
+.vscode/
+
+# Ignorar variáveis de ambiente do Docker
+.env
